@@ -1,0 +1,6 @@
+{
+  "name": "SmartTask AI",
+  "description": "A full-stack productivity web app with AI task prioritization, schedules, and chatbot.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
